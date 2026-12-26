@@ -16,6 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initContactForms();
   initProjectCarousel();
   initWhatsAppFloat();
+  initChromeEnhancements();
 });
 
 // Dynamic Copyright Year Updater - sets the current year dynamically in .copyright-year spans
@@ -1333,4 +1334,54 @@ function initWhatsAppFloat() {
   link.onmouseleave = () => { link.style.transform = 'scale(1)'; };
   link.innerHTML = '<svg viewBox="0 0 24 24" width="32" height="32" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
   document.body.appendChild(link);
+}
+
+// 11. Header tap-to-call, sticky mobile CTA bar, decorative-icon accessibility
+function initChromeEnhancements() {
+  document.querySelectorAll('.material-symbols-outlined').forEach((icon) => {
+    icon.setAttribute('aria-hidden', 'true');
+  });
+
+  const nav = document.getElementById('navbar');
+  if (nav && !nav.querySelector('.sq-header-call')) {
+    const ctaRow = nav.querySelector('.hidden.lg\\:flex.items-center.gap-3');
+    if (ctaRow) {
+      const call = document.createElement('a');
+      call.className = 'sq-header-call';
+      call.href = 'tel:+918883663001';
+      call.setAttribute('aria-label', 'Call SolarQube Energy on +91 8883663001');
+      call.innerHTML = '<span class="material-symbols-outlined" aria-hidden="true">call</span><span>+91 8883663001</span>';
+      ctaRow.prepend(call);
+    }
+    const toggle = document.getElementById('mobile-nav-toggle-btn');
+    if (toggle && !nav.querySelector('.sq-header-call-mobile')) {
+      const mCall = document.createElement('a');
+      mCall.className = 'sq-header-call-mobile';
+      mCall.href = 'tel:+918883663001';
+      mCall.setAttribute('aria-label', 'Call SolarQube Energy on +91 8883663001');
+      mCall.innerHTML = '<span class="material-symbols-outlined" aria-hidden="true">call</span>';
+      toggle.parentNode.insertBefore(mCall, toggle);
+    }
+    const panel = document.getElementById('mobile-nav-panel');
+    if (panel && !panel.querySelector('.sq-panel-call')) {
+      const pCall = document.createElement('a');
+      pCall.className = 'sq-panel-call min-h-[48px] flex items-center px-4 py-3 rounded-xl text-primary font-bold transition-all text-base border border-outline-variant/40 mt-2';
+      pCall.href = 'tel:+918883663001';
+      pCall.innerHTML = '<span class="material-symbols-outlined text-xl mr-3 text-secondary" aria-hidden="true">call</span><span>Call +91 8883663001</span>';
+      panel.appendChild(pCall);
+    }
+  }
+
+  if (!document.getElementById('sq-mobile-cta-bar')) {
+    const path = window.location.pathname.toLowerCase();
+    const quoteHref = (path === '/' || path.endsWith('/index.html') || path.endsWith('index.html')) ? '#contact' : 'contact.html';
+    const bar = document.createElement('nav');
+    bar.id = 'sq-mobile-cta-bar';
+    bar.setAttribute('aria-label', 'Quick contact');
+    bar.innerHTML =
+      '<a href="tel:+918883663001"><span class="material-symbols-outlined" aria-hidden="true">call</span><span>Call</span></a>' +
+      '<a class="sq-cta-whatsapp" href="https://wa.me/918883663001?text=Hi%20SolarQube%2C%20I%20would%20like%20to%20know%20more%20about%20solar%20solutions." target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">chat</span><span>WhatsApp</span></a>' +
+      '<a class="sq-cta-quote" href="' + quoteHref + '"><span class="material-symbols-outlined" aria-hidden="true">request_quote</span><span>Get Quote</span></a>';
+    document.body.appendChild(bar);
+  }
 }

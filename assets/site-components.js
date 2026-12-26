@@ -177,6 +177,7 @@
 
   <!-- Right CTA Button -->
   <div class="hidden lg:flex items-center gap-3">
+    <a class="sq-header-call" href="tel:+918883663001" aria-label="Call SolarQube Energy on +91 8883663001"><span class="material-symbols-outlined" aria-hidden="true">call</span><span>+91 8883663001</span></a>
     <a href="support.html" class="sq-support-btn"><span class="material-symbols-outlined" aria-hidden="true">support_agent</span><span>Support</span></a>
     <a href="contact.html" class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-label-md text-label-md px-5 py-2.5 min-h-[44px] rounded-full hover:bg-primary-container transition-all active:scale-95 btn-shimmer shadow-sm text-center font-semibold">
       <span>Get a Quote</span>
@@ -184,6 +185,7 @@
     </a>
   </div>
 
+  <a class="sq-header-call-mobile" href="tel:+918883663001" aria-label="Call SolarQube Energy on +91 8883663001"><span class="material-symbols-outlined" aria-hidden="true">call</span></a>
   <!-- Mobile Menu Button (Guaranteed 44x44px minimum tap target) -->
   <button class="lg:hidden min-w-[44px] min-h-[44px] p-2.5 text-primary rounded-xl hover:bg-surface-container-low active:bg-surface-container flex items-center justify-center focus:outline-none focus:ring-2 focus:ring-secondary/40" id="mobile-nav-toggle-btn" aria-label="Toggle navigation menu">
     <span class="material-symbols-outlined text-3xl">menu</span>
@@ -288,7 +290,7 @@ ${showBanner ? `
   <a class="flex items-center justify-center gap-2 group hover:opacity-90 transition-all text-center min-h-[44px]" href="residential-solar.html#subsidy">
     <span class="material-symbols-outlined text-body-md font-bold">info</span>
     <p class="font-label-md text-label-md font-bold">
-      PM Surya Ghar + TN State Subsidy — <span class="underline decoration-2 underline-offset-2 animate-subtle-pulse">Check Your Eligibility &amp; Calculate Savings (Up to ₹1,00,000)</span>
+      PM Surya Ghar update (26 Dec 2026): fresh applications are paused and reported to reopen 4 Jan 2027 — <span class="underline decoration-2 underline-offset-2">prepare your documents now</span>
       <span class="material-symbols-outlined text-sm inline-block align-middle group-hover:translate-x-1 transition-transform">arrow_forward</span>
     </p>
   </a>
@@ -317,7 +319,7 @@ ${showBanner ? `
       <p class="font-body-md text-body-md text-on-primary/80 max-w-sm mb-6 leading-relaxed">
         SolarQube Energy is a solar company in Salem, Tamil Nadu delivering complete solar EPC solutions for homes, businesses, and industrial facilities across Jalakandapuram, Salem, Erode, Coimbatore, and surrounding areas.
       </p>
-      <p class="font-caption text-caption text-on-primary/60">© <span class="copyright-year">${currentYear}</span> <a class="sq-credit" href="https://www.edgifydigital.in/" target="_blank" rel="noopener">Edgify Digital</a>. All Rights Reserved. <span aria-hidden="true">&nbsp;|&nbsp;</span> <a class="sq-credit sq-plain" href="privacy-policy.html">Privacy Policy</a></p>
+      <p class="font-caption text-caption text-on-primary/60">© <span class="copyright-year">${currentYear}</span> SolarQube Energy. All Rights Reserved. <span aria-hidden="true">&nbsp;|&nbsp;</span> <a class="sq-credit sq-plain" href="privacy-policy.html">Privacy Policy</a></p>
     </div>
 
     <!-- Links Columns -->
@@ -434,10 +436,10 @@ ${showBanner ? `
 
     function handleScroll() {
       if (window.scrollY > 10) {
-        nav.classList.add('shadow-md', 'bg-surface-container-lowest/95', 'backdrop-blur-md');
+        nav.classList.add('shadow-md');
         nav.classList.remove('bg-surface-container-lowest');
       } else {
-        nav.classList.remove('shadow-md', 'bg-surface-container-lowest/95', 'backdrop-blur-md');
+        nav.classList.remove('shadow-md');
         nav.classList.add('bg-surface-container-lowest');
       }
     }

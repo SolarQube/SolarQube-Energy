@@ -67,7 +67,7 @@
         
         /* Reveal Animations */
         .reveal {
-            opacity: 0;
+            opacity: 1;
             transform: translateY(30px);
             transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
         }
@@ -365,7 +365,7 @@
 <a class="flex items-center justify-center gap-2 group hover:opacity-90 transition-all" href="residential-solar.html">
 <span class="material-symbols-outlined text-body-md font-bold">info</span>
 <p class="font-label-md text-label-md font-bold text-center">
-      PM Surya Ghar + TN State Subsidy — <span class="underline decoration-2 underline-offset-2 animate-subtle-pulse">Check Your Eligibility &amp; Calculate Savings (Up to ₹1,00,000)</span>
+      PM Surya Ghar update (26 Dec 2026): fresh applications are paused and reported to reopen 4 Jan 2027 — <span class="underline decoration-2 underline-offset-2">prepare your documents now</span>
 <span class="material-symbols-outlined text-sm inline-block align-middle group-hover:translate-x-1 transition-transform">arrow_forward</span>
 </p>
 </a>
@@ -374,24 +374,29 @@
 <!-- Hero Section -->
 <section class="relative min-h-[80vh] flex items-center justify-center overflow-hidden bg-white">
 <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('/assets/photos/hero-background.jpg')"></div>
-<div class="absolute inset-0 bg-white/80 md:bg-transparent md:bg-gradient-to-r md:from-white/95 md:via-white/70 md:to-white/0"></div>
+<div class="absolute inset-0 bg-white/85 md:bg-transparent md:bg-gradient-to-r md:from-white/95 md:via-white/60 md:to-white/0"></div>
 <div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col items-center md:items-start text-center md:text-left">
-<div class="p-stack-md rounded-xl max-w-3xl animate-[fadeInUp_1s_ease-out]">
+<div class="sq-hero-inner p-stack-md rounded-xl max-w-3xl animate-[fadeInUp_1s_ease-out]">
 <span class="inline-block bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md px-3 py-1 rounded-full mb-4">Clean Power Managed with Precision</span>
 <h1 class="font-display-lg text-display-lg text-primary mb-6">
-                        Empowering India with <span class="text-secondary">Sustainable Solar</span> Solutions.
+                        Rooftop solar in Salem, <span class="text-secondary">installed by local engineers.</span>
                     </h1>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-2xl">
-                        SolarQube Energy is a solar company in Salem, Tamil Nadu offering Solar EPC for Residential, Commercial, and Utility-Scale Projects. Experience robust, innovative energy solutions designed for maximum efficiency.
+                        SolarQube Energy designs and installs rooftop solar for homes and businesses across Tamil Nadu — and handles the PM Surya Ghar subsidy and TANGEDCO net-metering paperwork for you.
                     </p>
 <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
 <a href="#contact" class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded-full hover:bg-primary-container transition-all active:scale-95 shadow-md flex items-center justify-center gap-2 btn-shimmer">
                             Get a Free Quote <span class="material-symbols-outlined text-sm">arrow_forward</span>
 </a>
-<a href="#solutions" class="border-2 border-secondary text-secondary font-label-md text-label-md px-8 py-4 rounded-full hover:bg-surface-container-low transition-all active:scale-95 flex items-center justify-center">
+<a href="#solutions" class="border-2 border-secondary bg-white/95 text-secondary font-label-md text-label-md px-8 py-4 rounded-full hover:bg-surface-container-low transition-all active:scale-95 flex items-center justify-center shadow-sm">
                             Our Solutions
                         </a>
 </div>
+<ul class="sq-trust-strip" aria-label="SolarQube track record">
+<li class="sq-trust-item"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span><strong>60+</strong> installations</span></li>
+<li class="sq-trust-item"><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span><strong>300+ kW</strong> installed</span></li>
+</ul>
+
 </div>
 </div>
 </section>
@@ -601,7 +606,7 @@
 <span class="absolute top-3 left-3 bg-primary text-white text-xs font-bold px-2.5 py-1 rounded-full shadow-sm">Commercial</span>
 </div>
 <div class="p-6 flex flex-col flex-grow">
-<h3 class="font-headline-md text-headline-md text-primary mb-1">30 kWp Industrial Rooftop Solar</h3>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">18 kW Industrial Rooftop Solar</h3>
 <div class="flex items-center gap-2 text-on-surface-variant mb-3">
 <span class="material-symbols-outlined text-sm text-secondary">location_on</span>
 <span class="font-label-md text-label-md">Erode, Tamil Nadu</span>
@@ -688,6 +693,22 @@
 </div>
 </section>
 
+<section class="py-stack-lg bg-surface-container-low" aria-label="Customer reviews">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-stack-lg"><h2 class="font-headline-lg text-headline-lg text-primary mb-2">Trusted by homeowners across Tamil Nadu</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Real experiences from SolarQube customers. <a class="text-secondary font-semibold underline underline-offset-2" href="projects.html#reviews">See more reviews on our Projects page</a>.</p></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6"><figure class="p-6 rounded-2xl bg-white border border-outline-variant/60 shadow-sm flex flex-col justify-between gap-4">
+<blockquote class="text-sm text-slate-700 leading-relaxed italic">&ldquo;Had a fantastic experience with SolarQube Energy for our home solar setup. The team was prompt, answered all our questions, and completed the installation without any hassle. Very clean work and great post-installation support. Highly recommended for rooftop solar!&rdquo;</blockquote>
+<figcaption class="pt-4 border-t border-slate-100 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-sm" aria-hidden="true">T</span><span class="font-bold text-sm text-primary">Thaleef</span></figcaption>
+</figure><figure class="p-6 rounded-2xl bg-white border border-outline-variant/60 shadow-sm flex flex-col justify-between gap-4">
+<blockquote class="text-sm text-slate-700 leading-relaxed italic">&ldquo;The solar service installation was excellent. The team was professional, efficient, and did a great job. Highly recommended!&rdquo;</blockquote>
+<figcaption class="pt-4 border-t border-slate-100 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-sm" aria-hidden="true">H</span><span class="font-bold text-sm text-primary">Harini Joesundhar</span></figcaption>
+</figure><figure class="p-6 rounded-2xl bg-white border border-outline-variant/60 shadow-sm flex flex-col justify-between gap-4">
+<blockquote class="text-sm text-slate-700 leading-relaxed italic">&ldquo;Good quality solar service with a well-organised workflow. The owner is very friendly and easy to approach for consultations and site surveys. Overall, a smooth and professional experience. Would recommend their service.&rdquo;</blockquote>
+<figcaption class="pt-4 border-t border-slate-100 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-sm" aria-hidden="true">V</span><span class="font-bold text-sm text-primary">Vijay Anand M K</span></figcaption>
+</figure></div>
+<p class="text-center mt-8"><a class="inline-flex items-center gap-2 border-2 border-secondary text-secondary font-label-md text-label-md px-6 py-3 rounded-full hover:bg-secondary hover:text-white transition-all font-semibold" href="https://g.page/r/Cc-J9nR4FIsTEAE/review" target="_blank" rel="noopener">Review us on Google <span class="material-symbols-outlined text-sm" aria-hidden="true">open_in_new</span></a></p>
+</div></section>
 <!-- Contact & Enquire Section -->
 <section class="py-stack-lg bg-surface-container-low reveal scroll-mt-24" id="contact">
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
@@ -699,20 +720,32 @@
 <form data-lead-form="Home page quote request" class="space-y-4" id="home-enquiry-form">
 <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;"/>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<input name="name" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Your Name" type="text" required/>
-<input name="phone" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Phone Number" type="tel" required/>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="home-name">Your name <span aria-hidden="true">*</span></label>
+<input id="home-name" name="name" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Your name" type="text" autocomplete="name" required/></div>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="home-phone">Phone number <span aria-hidden="true">*</span></label>
+<input id="home-phone" name="phone" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="10-digit mobile number" type="tel" autocomplete="tel" required/></div>
 </div>
-<input name="email" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Email Address (Optional)" type="email"/>
-<select name="interest" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" required>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="home-email">Email address <span class="font-normal text-on-surface-variant">(optional)</span></label>
+<input id="home-email" name="email" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="you@example.com" type="email" autocomplete="email"/></div>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="home-interest">Select solution <span aria-hidden="true">*</span></label>
+<select id="home-interest" name="interest" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" required>
 <option disabled="" selected="" value="">Select Solution</option>
 <option value="residential">Residential Rooftop Solar (PM Surya Ghar Subsidy)</option>
 <option value="commercial">Commercial & Industrial Solar (EPC + AMC)</option>
 <option value="canopies">Solar Canopies & Carports</option>
 <option value="open-access">Power Trading (Open Access / PPA)</option>
 <option value="utility">Utility-Scale Solar (MW Projects)</option>
-</select>
-<textarea name="message" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Your Location (Salem, Erode, Coimbatore, etc.) or Monthly Electricity Bill" rows="3"></textarea>
+</select></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="home-location">City / area</label>
+<input id="home-location" name="location" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="e.g. Salem" type="text" autocomplete="address-level2"/></div>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="home-monthly-bill">Monthly electricity bill (₹)</label>
+<input id="home-monthly-bill" name="monthly_bill" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="e.g. 4000" type="number" min="0" inputmode="numeric"/></div>
+</div>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="home-message">Message <span class="font-normal text-on-surface-variant">(optional)</span></label>
+<textarea id="home-message" name="message" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Anything else we should know?" rows="3"></textarea></div>
 <button class="w-full bg-primary text-on-primary font-label-md text-label-md py-3.5 rounded-full hover:bg-primary-container transition-all active:scale-95 shadow-md btn-shimmer font-semibold" type="submit">Submit Free Quote Request</button>
+<p class="text-xs text-on-surface-variant text-center leading-relaxed">Free assessment &middot; Engineer callback within 24 business hours &middot; No spam.<br/>By submitting, you agree to our <a class="text-secondary underline underline-offset-2" href="privacy-policy.html">Privacy Policy</a>.</p>
 </form>
 </div>
 </div>
@@ -772,7 +805,7 @@
       <p class="font-body-md text-body-md text-on-primary/80 max-w-sm mb-6 leading-relaxed">
         SolarQube Energy is a solar company in Salem, Tamil Nadu delivering complete solar EPC solutions for homes, businesses, and industrial facilities across Tamil Nadu.
       </p>
-      <p class="font-caption text-caption text-on-primary/60">© <span class="copyright-year">2026</span> <a class="sq-credit" href="https://www.edgifydigital.in/" target="_blank" rel="noopener">Edgify Digital</a>. All Rights Reserved. <span aria-hidden="true">&nbsp;|&nbsp;</span> <a class="sq-credit sq-plain" href="privacy-policy.html">Privacy Policy</a></p>
+      <p class="font-caption text-caption text-on-primary/60">© <span class="copyright-year">2026</span> SolarQube Energy. All Rights Reserved. <span aria-hidden="true">&nbsp;|&nbsp;</span> <a class="sq-credit sq-plain" href="privacy-policy.html">Privacy Policy</a></p>
     </div>
 
     <!-- Links Columns -->
@@ -865,10 +898,10 @@
         window.addEventListener('scroll', () => {
             const nav = document.getElementById('navbar');
             if (window.scrollY > 10) {
-                nav.classList.add('shadow-md', 'bg-surface-container-lowest/90', 'backdrop-blur-md');
+                nav.classList.add('shadow-md');
                 nav.classList.remove('bg-surface-container-lowest');
             } else {
-                nav.classList.remove('shadow-md', 'bg-surface-container-lowest/90', 'backdrop-blur-md');
+                nav.classList.remove('shadow-md');
                 nav.classList.add('bg-surface-container-lowest');
             }
         });
