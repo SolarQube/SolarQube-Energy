@@ -83,7 +83,7 @@
         }
 
         .scroll-reveal {
-            opacity: 0;
+            opacity: 1;
             transform: translateY(20px);
             transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
         }
@@ -145,7 +145,7 @@
       "name": "How much does a rooftop solar system cost in Salem?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The cost depends on your system size, the panels and inverter chosen, your roof type and structure, and subsidy eligibility. We do not publish a one-size-fits-all price. Please contact us for a free site assessment and a written quotation."
+        "text": "As an indicative example from our calculator, a 3 kW home system is approximately ₹2.2 lakh before subsidy; with up to ₹1 lakh combined central and Tamil Nadu subsidy (subject to an available slot and eligibility), the net cost is approximately ₹1.2 lakh. Your final price depends on system size, panels and inverter chosen, roof type and structure. Contact us for a free site assessment and a written quotation."
       }
     },
     {
@@ -153,7 +153,7 @@
       "name": "How does the PM Surya Ghar subsidy work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is a central scheme that supports residential rooftop solar. The amount depends on the capacity installed and the rules at the time. We handle registration, installation and commissioning paperwork. Contact us for the current slab for your system size."
+        "text": "PM Surya Ghar central subsidy is ₹30,000 for 1 kW, ₹60,000 for 2 kW and up to ₹78,000 for 3 kW and above; the Tamil Nadu top-up adds ₹5,000, ₹10,000 and up to ₹22,000 respectively — up to ₹1,00,000 combined, subject to available slots and eligibility. Updated 26 Dec 2026: fresh applications are paused and reported to reopen 4 Jan 2027 at 4 pm; select your vendor within 7 days and complete installation and submit details by 31 Mar 2027 for central assistance. We handle registration, installation and commissioning paperwork."
       }
     },
     {
@@ -371,15 +371,15 @@
 <!-- Hero Section -->
 <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center mb-stack-lg min-h-[60vh] rounded-xl overflow-hidden bg-surface-container-low">
 <div class="p-margin-mobile md:p-margin-desktop flex flex-col justify-center">
-<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg mb-stack-sm text-primary-container opacity-0 animate-fade-in-up" style="animation-delay: 100ms;">Power Your Home with Solar</h1>
-<p class="font-body-lg text-body-lg mb-stack-md text-on-surface-variant max-w-2xl opacity-0 animate-fade-in-up" style="animation-delay: 200ms;">Switch to clean, renewable energy and slash your electricity bills. SolarQube provides premium residential installations tailored for your home's unique needs.</p>
-<div class="flex flex-wrap gap-4 opacity-0 animate-fade-in-up" style="animation-delay: 300ms;">
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg mb-stack-sm text-primary-container animate-fade-in-up" style="animation-delay: 100ms;">Power Your Home with Solar</h1>
+<p class="font-body-lg text-body-lg mb-stack-md text-on-surface-variant max-w-2xl animate-fade-in-up" style="animation-delay: 200ms;">Switch to clean, renewable energy and slash your electricity bills. SolarQube provides premium residential installations tailored for your home's unique needs.</p>
+<div class="flex flex-wrap gap-4 animate-fade-in-up" style="animation-delay: 300ms;">
 <a href="contact.html" class="inline-block bg-primary-container text-on-primary font-label-md text-label-md px-8 py-4 rounded-full hover:bg-primary transition-colors shadow-lg">Get a Free Site Visit</a>
 <a href="#calculator" class="inline-block border-2 border-primary-container text-primary-container font-label-md text-label-md px-8 py-4 rounded-full hover:bg-primary-container hover:text-on-primary transition-colors">Calculate Savings</a>
 </div>
-<div class="flex gap-8 mt-stack-md opacity-0 animate-fade-in-up" style="animation-delay: 400ms;">
+<div class="flex gap-8 mt-stack-md animate-fade-in-up" style="animation-delay: 400ms;">
 <div>
-<div class="font-headline-lg text-2xl md:text-3xl text-primary-container font-extrabold">40+</div>
+<div class="font-headline-lg text-2xl md:text-3xl text-primary-container font-extrabold">60+</div>
 <div class="text-xs text-on-surface-variant mt-0.5">Installations</div>
 </div>
 <div>
@@ -393,13 +393,17 @@
 </div>
 </section>
 <!-- Residential Services Grid -->
-<div class="w-full bg-primary-container text-on-primary py-4 px-margin-mobile md:px-margin-desktop rounded-xl mb-stack-lg flex flex-col md:flex-row items-center justify-between gap-4 scroll-reveal">
-<div class="flex items-center gap-3">
-<span class="material-symbols-outlined text-secondary-fixed">schedule</span>
-<span class="font-headline-md text-body-lg md:text-headline-md font-bold">Subsidy Scheme Ending Soon —</span>
-<span class="font-body-md hidden md:inline">Secure your government benefits before the deadline.</span>
+<div class="w-full bg-primary-container text-on-primary py-5 px-margin-mobile md:px-margin-desktop rounded-xl mb-stack-lg scroll-reveal" role="status">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary-fixed" aria-hidden="true">schedule</span>
+<div>
+<p class="font-headline-md text-body-lg md:text-headline-md font-bold">PM Surya Ghar applications: January reopening</p>
+<p class="font-body-md mt-1">Updated 26 Dec 2026: fresh applications are paused and are reported to reopen on <strong>4 Jan 2027 at 4 pm</strong>. Select your vendor within <strong>7 days</strong> of applying, and complete installation and submit details by <strong>31 Mar 2027</strong> for central assistance. Subsidy is subject to available slots and eligibility — prepare your documents now. <a class="underline underline-offset-2 font-semibold" href="https://pmsuryaghar.gov.in" target="_blank" rel="noopener noreferrer">Official portal</a></p>
 </div>
-<a href="#subsidy" class="bg-secondary text-on-primary font-label-md text-label-md px-6 py-2 rounded-full hover:bg-secondary-container hover:text-on-secondary-container transition-colors whitespace-nowrap">Check My Eligibility</a>
+</div>
+<a href="contact.html" class="bg-secondary text-on-primary font-label-md text-label-md px-6 py-3 rounded-full hover:bg-secondary-container hover:text-on-secondary-container transition-colors whitespace-nowrap text-center">Join the January list</a>
+</div>
 </div>
 <!-- Benefits Section -->
 <section class="mb-stack-lg bg-surface-container-low rounded-xl p-margin-mobile md:p-margin-desktop">
@@ -546,7 +550,7 @@
       <!-- Subsidy note -->
       <div class="border-t border-outline-variant/50 pt-6 mt-auto">
         <p class="text-xs text-on-surface-variant leading-relaxed">
-          <span class="font-semibold text-primary">PM Surya Ghar central subsidy</span> (&#8377;30,000&ndash;&#8377;78,000) plus a <span class="font-semibold text-primary">Tamil Nadu State top-up</span> (&#8377;5,000&ndash;&#8377;22,000) &mdash; up to &#8377;1,00,000 total &mdash; is credited directly to your bank account. We handle both portals' paperwork.
+          <span class="font-semibold text-primary">PM Surya Ghar central subsidy</span> (&#8377;30,000&ndash;&#8377;78,000) plus a <span class="font-semibold text-primary">Tamil Nadu State top-up</span> (&#8377;5,000&ndash;&#8377;22,000) &mdash; up to &#8377;1,00,000 total &mdash; is credited directly to your bank account, subject to an available subsidy slot and eligibility. We handle both portals' paperwork.
         </p>
       </div>
 
@@ -617,7 +621,7 @@
       </a>
 
       <p class="text-xs text-on-surface-variant text-center mt-4 leading-relaxed">
-        Indicative estimate. Final figures depend on a site survey and TANGEDCO net-metering approval.
+        Indicative estimate assuming an available subsidy slot and eligibility. Final figures depend on a site survey and TANGEDCO net-metering approval.
       </p>
 
     </div>
@@ -705,6 +709,21 @@
   </div>
 </div>
 </section>
+<section class="py-stack-lg bg-surface-container-low" aria-label="Customer reviews">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-stack-lg"><h2 class="font-headline-lg text-headline-lg text-primary mb-2">What our home solar customers say</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Real experiences from SolarQube customers. <a class="text-secondary font-semibold underline underline-offset-2" href="projects.html#reviews">See more reviews on our Projects page</a>.</p></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6"><figure class="p-6 rounded-2xl bg-white border border-outline-variant/60 shadow-sm flex flex-col justify-between gap-4">
+<blockquote class="text-sm text-slate-700 leading-relaxed italic">&ldquo;Had a fantastic experience with SolarQube Energy for our home solar setup. The team was prompt, answered all our questions, and completed the installation without any hassle. Very clean work and great post-installation support. Highly recommended for rooftop solar!&rdquo;</blockquote>
+<figcaption class="pt-4 border-t border-slate-100 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-sm" aria-hidden="true">T</span><span class="font-bold text-sm text-primary">Thaleef</span></figcaption>
+</figure><figure class="p-6 rounded-2xl bg-white border border-outline-variant/60 shadow-sm flex flex-col justify-between gap-4">
+<blockquote class="text-sm text-slate-700 leading-relaxed italic">&ldquo;The solar service installation was excellent. The team was professional, efficient, and did a great job. Highly recommended!&rdquo;</blockquote>
+<figcaption class="pt-4 border-t border-slate-100 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-sm" aria-hidden="true">H</span><span class="font-bold text-sm text-primary">Harini Joesundhar</span></figcaption>
+</figure><figure class="p-6 rounded-2xl bg-white border border-outline-variant/60 shadow-sm flex flex-col justify-between gap-4">
+<blockquote class="text-sm text-slate-700 leading-relaxed italic">&ldquo;Good quality solar service with a well-organised workflow. The owner is very friendly and easy to approach for consultations and site surveys. Overall, a smooth and professional experience. Would recommend their service.&rdquo;</blockquote>
+<figcaption class="pt-4 border-t border-slate-100 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center font-bold text-sm" aria-hidden="true">V</span><span class="font-bold text-sm text-primary">Vijay Anand M K</span></figcaption>
+</figure></div>
+</div></section>
 <section id="residential-faq" class="py-stack-lg px-margin-mobile md:px-margin-desktop scroll-mt-24">
 <div class="max-w-3xl mx-auto">
 <h2 class="font-headline-lg text-primary mb-6 text-center">Residential solar: frequently asked questions</h2>
@@ -714,14 +733,14 @@
 How much does a rooftop solar system cost in Salem?
 <span class="material-symbols-outlined text-secondary group-open:rotate-180 transition-transform flex-shrink-0">expand_more</span>
 </summary>
-<p class="mt-4 font-body-md text-body-md text-on-surface-variant">The cost depends on your system size, the panels and inverter chosen, your roof type and structure, and subsidy eligibility. We do not publish a one-size-fits-all price. Please contact us for a free site assessment and a written quotation.</p>
+<p class="mt-4 font-body-md text-body-md text-on-surface-variant">As an indicative example from our calculator, a 3 kW home system is approximately ₹2.2 lakh before subsidy; with up to ₹1 lakh combined central and Tamil Nadu subsidy (subject to an available slot and eligibility), the net cost is approximately ₹1.2 lakh. Your final price depends on system size, panels and inverter chosen, roof type and structure. Contact us for a free site assessment and a written quotation.</p>
 </details>
 <details class="bg-surface-container-lowest border border-outline-variant rounded-lg p-4 cursor-pointer group">
 <summary class="font-headline-md text-body-lg font-medium text-primary flex justify-between items-center list-none gap-4">
 How does the PM Surya Ghar subsidy work?
 <span class="material-symbols-outlined text-secondary group-open:rotate-180 transition-transform flex-shrink-0">expand_more</span>
 </summary>
-<p class="mt-4 font-body-md text-body-md text-on-surface-variant">It is a central scheme that supports residential rooftop solar. The amount depends on the capacity installed and the rules at the time. We handle registration, installation and commissioning paperwork. Contact us for the current slab for your system size.</p>
+<p class="mt-4 font-body-md text-body-md text-on-surface-variant">PM Surya Ghar central subsidy is ₹30,000 for 1 kW, ₹60,000 for 2 kW and up to ₹78,000 for 3 kW and above; the Tamil Nadu top-up adds ₹5,000, ₹10,000 and up to ₹22,000 respectively — up to ₹1,00,000 combined, subject to available slots and eligibility. Updated 26 Dec 2026: fresh applications are paused and reported to reopen 4 Jan 2027 at 4 pm; select your vendor within 7 days and complete installation and submit details by 31 Mar 2027 for central assistance. We handle registration, installation and commissioning paperwork.</p>
 </details>
 <details class="bg-surface-container-lowest border border-outline-variant rounded-lg p-4 cursor-pointer group">
 <summary class="font-headline-md text-body-lg font-medium text-primary flex justify-between items-center list-none gap-4">
@@ -766,7 +785,7 @@ Does a solar system need maintenance?
       <p class="font-body-md text-body-md text-on-primary/80 max-w-sm mb-6 leading-relaxed">
         SolarQube Energy is a solar company in Salem, Tamil Nadu delivering complete solar EPC solutions for homes, businesses, and industrial facilities across Tamil Nadu.
       </p>
-      <p class="font-caption text-caption text-on-primary/60">© <span class="copyright-year">2026</span> <a class="sq-credit" href="https://www.edgifydigital.in/" target="_blank" rel="noopener">Edgify Digital</a>. All Rights Reserved. <span aria-hidden="true">&nbsp;|&nbsp;</span> <a class="sq-credit sq-plain" href="privacy-policy.html">Privacy Policy</a></p>
+      <p class="font-caption text-caption text-on-primary/60">© <span class="copyright-year">2026</span> SolarQube Energy. All Rights Reserved. <span aria-hidden="true">&nbsp;|&nbsp;</span> <a class="sq-credit sq-plain" href="privacy-policy.html">Privacy Policy</a></p>
     </div>
 
     <!-- Links Columns -->

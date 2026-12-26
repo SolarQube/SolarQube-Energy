@@ -401,3 +401,27 @@ footer h4 { font-size: 14px !important; line-height: 20px !important; letter-spa
 .sq-credit{color:inherit;font-weight:600;text-decoration:none}
 .sq-credit:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .sq-credit.sq-plain{font-weight:400}
+
+/* ===== Priority fixes 2026-12-26: opaque header, header call, mobile CTA bar ===== */
+#navbar { background-color: #ffffff !important; backdrop-filter: none !important; }
+.reveal-on-scroll { opacity: 1; transform: none; }
+.sq-header-call{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:10px 14px;border-radius:9999px;color:#1b1d3a;font-weight:700;font-size:14px;line-height:20px;text-decoration:none;white-space:nowrap}
+.sq-header-call:hover{color:#4a4ce0;background:#f6f6fd}
+.sq-header-call .material-symbols-outlined{font-size:20px;color:#4a4ce0}
+.sq-header-call-mobile{display:none;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin-left:auto;color:#1b1d3a;border-radius:12px;text-decoration:none}
+.sq-header-call-mobile .material-symbols-outlined{font-size:26px;color:#4a4ce0}
+@media (max-width:1259px){.sq-header-call-mobile{display:inline-flex}}
+#sq-mobile-cta-bar{display:none}
+@media (max-width:1023px){
+  body{padding-bottom:calc(62px + env(safe-area-inset-bottom,0px))}
+  #sq-whatsapp-float{display:none !important}
+  #sq-mobile-cta-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;background:#ffffff;border-top:1px solid #e2e8f0;box-shadow:0 -4px 18px rgba(13,27,76,.12);padding-bottom:env(safe-area-inset-bottom,0px)}
+  #sq-mobile-cta-bar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:62px;padding:6px 4px;font-size:13px;line-height:16px;font-weight:700;color:#1b1d3a;text-decoration:none}
+  #sq-mobile-cta-bar a .material-symbols-outlined{font-size:22px;color:#4a4ce0}
+  #sq-mobile-cta-bar a.sq-cta-quote{background:#1b1d3a;color:#ffffff}
+  #sq-mobile-cta-bar a.sq-cta-quote .material-symbols-outlined{color:#ffffff}
+  #sq-mobile-cta-bar a.sq-cta-whatsapp .material-symbols-outlined{color:#128c4a}
+}
+@media (prefers-reduced-motion: reduce){
+  .reveal-on-scroll{transition:none}
+}

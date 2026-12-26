@@ -151,7 +151,7 @@
       "name": "How much does solar cost in Salem?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The cost depends on system size, panel and inverter choice, roof type and structure, and whether subsidy applies. We do not publish a one-size-fits-all price. Please call or WhatsApp us, or fill the form on this page, and we will arrange a free site assessment and a written quotation for your requirement in Salem."
+        "text": "As an indicative example from our calculator, a 3 kW home system is approximately ₹2.2 lakh before subsidy; with up to ₹1 lakh combined central and Tamil Nadu subsidy (subject to an available slot and eligibility), the net cost is approximately ₹1.2 lakh. Your final price depends on system size, panels and inverter chosen, roof type and structure. Contact us for a free site assessment and a written quotation."
       }
     },
     {
@@ -478,7 +478,7 @@
 How much does solar cost in Salem?
 <span class="material-symbols-outlined text-secondary group-open:rotate-180 transition-transform flex-shrink-0">expand_more</span>
 </summary>
-<p class="mt-4 font-body-md text-body-md text-on-surface-variant">The cost depends on system size, panel and inverter choice, roof type and structure, and whether subsidy applies. We do not publish a one-size-fits-all price. Please call or WhatsApp us, or fill the form on this page, and we will arrange a free site assessment and a written quotation for your requirement in Salem.</p>
+<p class="mt-4 font-body-md text-body-md text-on-surface-variant">As an indicative example from our calculator, a 3 kW home system is approximately ₹2.2 lakh before subsidy; with up to ₹1 lakh combined central and Tamil Nadu subsidy (subject to an available slot and eligibility), the net cost is approximately ₹1.2 lakh. Your final price depends on system size, panels and inverter chosen, roof type and structure. Contact us for a free site assessment and a written quotation.</p>
 </details>
 <details class="bg-surface-container-lowest border border-outline-variant rounded-lg p-4 cursor-pointer group">
 <summary class="font-headline-md text-body-lg font-medium text-primary flex justify-between items-center list-none gap-4">
@@ -535,11 +535,15 @@ How do I get a quote?
 <form data-lead-form="Town page - Salem" class="space-y-4" id="town-enquiry-form">
 <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;"/>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-<input name="name" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Your Name" type="text" required/>
-<input name="phone" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Phone Number" type="tel" required/>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="town-name">Your name <span aria-hidden="true">*</span></label>
+<input id="town-name" name="name" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Your name" type="text" autocomplete="name" required/></div>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="town-phone">Phone number <span aria-hidden="true">*</span></label>
+<input id="town-phone" name="phone" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="10-digit mobile number" type="tel" autocomplete="tel" required/></div>
 </div>
-<input name="email" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Email Address (Optional)" type="email"/>
-<select name="interest" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" required>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="town-email">Email address <span class="font-normal text-on-surface-variant">(optional)</span></label>
+<input id="town-email" name="email" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="you@example.com" type="email" autocomplete="email"/></div>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="town-interest">Select solution <span aria-hidden="true">*</span></label>
+<select id="town-interest" name="interest" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" required>
 <option disabled="" selected="" value="">Select Solution</option>
 <option value="residential">Residential Rooftop Solar (PM Surya Ghar Subsidy)</option>
 <option value="commercial">Commercial &amp; Industrial Solar (EPC + AMC)</option>
@@ -547,9 +551,17 @@ How do I get a quote?
 <option value="canopies">Solar Canopies &amp; Carports</option>
 <option value="open-access">Power Trading (Open Access / PPA)</option>
 <option value="utility">Utility-Scale Solar (MW Projects)</option>
-</select>
-<textarea name="message" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Your location in Salem or monthly electricity bill" rows="3"></textarea>
+</select></div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="town-location">City / area</label>
+<input id="town-location" name="location" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Your area in Salem" type="text" autocomplete="address-level2"/></div>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="town-monthly-bill">Monthly electricity bill (₹)</label>
+<input id="town-monthly-bill" name="monthly_bill" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="e.g. 4000" type="number" min="0" inputmode="numeric"/></div>
+</div>
+<div><label class="block text-sm font-semibold text-primary mb-1.5" for="town-message">Message <span class="font-normal text-on-surface-variant">(optional)</span></label>
+<textarea id="town-message" name="message" class="w-full p-3 rounded-lg border border-outline-variant bg-surface focus:border-secondary outline-none transition-all text-sm" placeholder="Anything else we should know?" rows="3"></textarea></div>
 <button class="w-full bg-primary text-on-primary font-label-md text-label-md py-3.5 rounded-full hover:bg-primary-container transition-all active:scale-95 shadow-md font-semibold" type="submit">Submit Free Quote Request</button>
+<p class="text-xs text-on-surface-variant text-center leading-relaxed">Free assessment &middot; Engineer callback within 24 business hours &middot; No spam.<br/>By submitting, you agree to our <a class="text-secondary underline underline-offset-2" href="privacy-policy.html">Privacy Policy</a>.</p>
 <div id="form-success-msg" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm text-center" role="status" aria-live="polite"><strong>Thank you!</strong> Your solar enquiry for Salem has been received. Our engineering team will contact you within 24 hours.</div>
 </form>
 </div>
@@ -567,7 +579,7 @@ How do I get a quote?
       <p class="font-body-md text-body-md text-on-primary/80 max-w-sm mb-6 leading-relaxed">
         SolarQube Energy is a solar company in Salem, Tamil Nadu delivering complete solar EPC solutions for homes, businesses, and industrial facilities across Tamil Nadu.
       </p>
-      <p class="font-caption text-caption text-on-primary/60">© <span class="copyright-year">2026</span> <a class="sq-credit" href="https://www.edgifydigital.in/" target="_blank" rel="noopener">Edgify Digital</a>. All Rights Reserved. <span aria-hidden="true">&nbsp;|&nbsp;</span> <a class="sq-credit sq-plain" href="privacy-policy.html">Privacy Policy</a></p>
+      <p class="font-caption text-caption text-on-primary/60">© <span class="copyright-year">2026</span> SolarQube Energy. All Rights Reserved. <span aria-hidden="true">&nbsp;|&nbsp;</span> <a class="sq-credit sq-plain" href="privacy-policy.html">Privacy Policy</a></p>
     </div>
 
     <!-- Links Columns -->

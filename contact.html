@@ -92,7 +92,7 @@
       "name": "Do you offer free site visits?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, for commercial and industrial projects, we provide complimentary initial site assessments to evaluate solar feasibility and potential yield."
+        "text": "Yes. We provide a free initial site assessment for homes as well as commercial and industrial projects, to evaluate solar feasibility and potential yield."
       }
     },
     {
@@ -108,7 +108,7 @@
       "name": "How much does solar cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The cost depends on system size, components, roof type and subsidy eligibility, so we do not publish a single price. Contact us for a free site assessment and a written quotation."
+        "text": "As an indicative example from our calculator, a 3 kW home system is approximately ₹2.2 lakh before subsidy; with up to ₹1 lakh combined central and Tamil Nadu subsidy (subject to an available slot and eligibility), the net cost is approximately ₹1.2 lakh. Your final price depends on system size, panels and inverter chosen, roof type and structure. Contact us for a free site assessment and a written quotation."
       }
     },
     {
@@ -116,7 +116,7 @@
       "name": "How does the PM Surya Ghar subsidy work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It is a central scheme supporting residential rooftop solar. The amount depends on the capacity installed and the current scheme rules. We handle registration, documentation and commissioning paperwork. Contact us for the current slab."
+        "text": "PM Surya Ghar central subsidy is ₹30,000 for 1 kW, ₹60,000 for 2 kW and up to ₹78,000 for 3 kW and above; the Tamil Nadu top-up adds ₹5,000, ₹10,000 and up to ₹22,000 respectively — up to ₹1,00,000 combined, subject to available slots and eligibility. Updated 26 Dec 2026: fresh applications are paused and reported to reopen 4 Jan 2027 at 4 pm; select your vendor within 7 days and complete installation and submit details by 31 Mar 2027 for central assistance. We handle registration, installation and commissioning paperwork."
       }
     },
     {
@@ -357,21 +357,21 @@
 <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0;"/>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
 <div>
-<label class="block font-label-md text-label-md text-on-surface mb-2">Name</label>
-<input name="name" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors" placeholder="Your full name" type="text" required/>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="contact-name">Name <span aria-hidden="true">*</span></label>
+<input id="contact-name" name="name" autocomplete="name" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors" placeholder="Your full name" type="text" required/>
 </div>
 <div>
-<label class="block font-label-md text-label-md text-on-surface mb-2">Phone</label>
-<input name="phone" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors" placeholder="Your phone number" type="tel" required/>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="contact-phone">Phone <span aria-hidden="true">*</span></label>
+<input id="contact-phone" name="phone" autocomplete="tel" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors" placeholder="Your phone number" type="tel" required/>
 </div>
 </div>
 <div>
-<label class="block font-label-md text-label-md text-on-surface mb-2">Email</label>
-<input name="email" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors" placeholder="Your email address" type="email"/>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="contact-email">Email <span class="font-normal text-on-surface-variant">(optional)</span></label>
+<input id="contact-email" name="email" autocomplete="email" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors" placeholder="Your email address" type="email"/>
 </div>
 <div>
-<label class="block font-label-md text-label-md text-on-surface mb-2">I'm interested in</label>
-<select name="interest" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors">
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="contact-interest">I'm interested in</label>
+<select id="contact-interest" name="interest" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors">
 <option>Residential Solar</option>
 <option>Commercial &amp; Industrial</option>
 <option>Canopies &amp; Carports</option>
@@ -379,13 +379,20 @@
 <option>Utility Scale</option>
 </select>
 </div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div><label class="block font-label-md text-label-md text-on-surface mb-2" for="contact-location">City / area</label>
+<input id="contact-location" name="location" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors" placeholder="e.g. Salem" type="text" autocomplete="address-level2"/></div>
+<div><label class="block font-label-md text-label-md text-on-surface mb-2" for="contact-monthly-bill">Monthly electricity bill (₹)</label>
+<input id="contact-monthly-bill" name="monthly_bill" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors" placeholder="e.g. 4000" type="number" min="0" inputmode="numeric"/></div>
+</div>
 <div>
-<label class="block font-label-md text-label-md text-on-surface mb-2">Message</label>
-<textarea name="message" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors" placeholder="Tell us more about your requirements..." rows="4"></textarea>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="contact-message">Message <span class="font-normal text-on-surface-variant">(optional)</span></label>
+<textarea id="contact-message" name="message" class="w-full bg-surface-container-lowest border border-outline-variant rounded-md px-4 py-3 focus:ring-1 focus:ring-primary focus:border-primary transition-colors" placeholder="Tell us more about your requirements..." rows="4"></textarea>
 </div>
 <button class="w-full bg-[#4a4ce0] text-on-primary font-label-md text-label-md py-3 px-6 rounded-md hover:bg-secondary transition-colors mt-4 shadow-sm font-semibold" type="submit">
                         Submit Inquiry
                     </button>
+<p class="text-xs text-on-surface-variant text-center mt-3">Free assessment &middot; Engineer callback within 24 business hours &middot; No spam.</p>
 <p style="font-size:12px;line-height:16px;color:#5b5f7a;text-align:center;margin:12px 0 0">By submitting this enquiry you agree to our <a href="privacy-policy.html" style="color:#4a4ce0;text-decoration:underline">Privacy Policy</a>.</p>
 </form>
 </div>
@@ -443,7 +450,7 @@
                         Do you offer free site visits?
                         <span class="material-symbols-outlined text-secondary group-open:rotate-180 transition-transform">expand_more</span>
 </summary>
-<p class="mt-4 font-body-md text-body-md text-on-surface-variant">Yes, for commercial and industrial projects, we provide complimentary initial site assessments to evaluate solar feasibility and potential yield.</p>
+<p class="mt-4 font-body-md text-body-md text-on-surface-variant">Yes. We provide a free initial site assessment for homes as well as commercial and industrial projects, to evaluate solar feasibility and potential yield.</p>
 </details>
 <details class="bg-surface-container-lowest border border-outline-variant rounded-lg p-4 cursor-pointer group">
 <summary class="font-headline-md text-body-lg font-medium text-primary flex justify-between items-center list-none">
@@ -457,14 +464,14 @@
 How much does solar cost?
 <span class="material-symbols-outlined text-secondary group-open:rotate-180 transition-transform flex-shrink-0">expand_more</span>
 </summary>
-<p class="mt-4 font-body-md text-body-md text-on-surface-variant">The cost depends on system size, components, roof type and subsidy eligibility, so we do not publish a single price. Contact us for a free site assessment and a written quotation.</p>
+<p class="mt-4 font-body-md text-body-md text-on-surface-variant">As an indicative example from our calculator, a 3 kW home system is approximately ₹2.2 lakh before subsidy; with up to ₹1 lakh combined central and Tamil Nadu subsidy (subject to an available slot and eligibility), the net cost is approximately ₹1.2 lakh. Your final price depends on system size, panels and inverter chosen, roof type and structure. Contact us for a free site assessment and a written quotation.</p>
 </details>
 <details class="bg-surface-container-lowest border border-outline-variant rounded-lg p-4 cursor-pointer group">
 <summary class="font-headline-md text-body-lg font-medium text-primary flex justify-between items-center list-none gap-4">
 How does the PM Surya Ghar subsidy work?
 <span class="material-symbols-outlined text-secondary group-open:rotate-180 transition-transform flex-shrink-0">expand_more</span>
 </summary>
-<p class="mt-4 font-body-md text-body-md text-on-surface-variant">It is a central scheme supporting residential rooftop solar. The amount depends on the capacity installed and the current scheme rules. We handle registration, documentation and commissioning paperwork. Contact us for the current slab.</p>
+<p class="mt-4 font-body-md text-body-md text-on-surface-variant">PM Surya Ghar central subsidy is ₹30,000 for 1 kW, ₹60,000 for 2 kW and up to ₹78,000 for 3 kW and above; the Tamil Nadu top-up adds ₹5,000, ₹10,000 and up to ₹22,000 respectively — up to ₹1,00,000 combined, subject to available slots and eligibility. Updated 26 Dec 2026: fresh applications are paused and reported to reopen 4 Jan 2027 at 4 pm; select your vendor within 7 days and complete installation and submit details by 31 Mar 2027 for central assistance. We handle registration, installation and commissioning paperwork.</p>
 </details>
 <details class="bg-surface-container-lowest border border-outline-variant rounded-lg p-4 cursor-pointer group">
 <summary class="font-headline-md text-body-lg font-medium text-primary flex justify-between items-center list-none gap-4">
@@ -494,7 +501,7 @@ Do you provide solar maintenance (AMC)?
       <p class="font-body-md text-body-md text-on-primary/80 max-w-sm mb-6 leading-relaxed">
         SolarQube Energy is a solar company in Salem, Tamil Nadu delivering complete solar EPC solutions for homes, businesses, and industrial facilities across Tamil Nadu.
       </p>
-      <p class="font-caption text-caption text-on-primary/60">© <span class="copyright-year">2026</span> <a class="sq-credit" href="https://www.edgifydigital.in/" target="_blank" rel="noopener">Edgify Digital</a>. All Rights Reserved. <span aria-hidden="true">&nbsp;|&nbsp;</span> <a class="sq-credit sq-plain" href="privacy-policy.html">Privacy Policy</a></p>
+      <p class="font-caption text-caption text-on-primary/60">© <span class="copyright-year">2026</span> SolarQube Energy. All Rights Reserved. <span aria-hidden="true">&nbsp;|&nbsp;</span> <a class="sq-credit sq-plain" href="privacy-policy.html">Privacy Policy</a></p>
     </div>
 
     <!-- Links Columns -->
